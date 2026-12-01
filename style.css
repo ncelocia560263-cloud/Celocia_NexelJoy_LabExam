@@ -1,0 +1,259 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f3f4fa;
+    color: #1a1d2e;
+}
+
+.auth-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* LEFT BRAND PANEL */
+
+.brand-panel {
+    width: 41.67%;
+    min-height: 100vh;
+    background: #1b2150;
+    color: white;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.brand-star {
+    color: #f2c14e;
+    font-size: 29px;
+}
+
+.constellation {
+    position: absolute;
+    width: 75%;
+    max-width: 440px;
+    top: 31%;
+    left: 12%;
+}
+
+.constellation svg {
+    width: 100%;
+}
+
+.brand-message {
+    margin-top: auto;
+    padding-bottom: 0;
+}
+
+.brand-message h1 {
+    font-size: 48px;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.brand-message p {
+    font-size: 16px;
+    color: #c9cdf0;
+}
+
+/* RIGHT FORM PANEL */
+
+.form-panel {
+    width: 58.33%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 30px;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-content h2 {
+    font-size: 32px;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: #555a74;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+/* FORM FIELDS */
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 47px;
+    padding: 0 14px;
+    border: 1px solid #c5c9de;
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #3d478f;
+    box-shadow: 0 0 0 2px rgba(61, 71, 143, 0.10);
+}
+
+.form-group input::placeholder {
+    color: #757575;
+}
+
+/* PASSWORD */
+
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 60px;
+}
+
+.show-password {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #3d478f;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* PASSWORD REQUIREMENTS */
+
+.password-rules {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    font-size: 12px;
+    color: #555a74;
+}
+
+/* BUTTON */
+
+.primary-button {
+    width: 100%;
+    height: 50px;
+    background: #f2c14e;
+    border: none;
+    border-radius: 30px;
+    color: #1a1d2e;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    background: #e6b63e;
+    transform: translateY(-1px);
+}
+
+/* NAVIGATION */
+
+.switch-link {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 14px;
+    color: #555a74;
+}
+
+.switch-link a {
+    color: #3d478f;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+
+.message {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.message.success {
+    background: #e5f6e9;
+    color: #20743a;
+}
+
+.message.error {
+    background: #fde8e8;
+    color: #b42318;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .brand-panel {
+        width: 100%;
+        min-height: 220px;
+        padding: 25px;
+    }
+
+    .constellation {
+        display: none;
+    }
+
+    .brand-message {
+        margin-top: 45px;
+    }
+
+    .brand-message h1 {
+        font-size: 30px;
+    }
+
+    .form-panel {
+        width: 100%;
+        min-height: auto;
+        padding: 50px 25px;
+    }
+}
